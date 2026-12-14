@@ -1,63 +1,53 @@
 # 👋 Hi, I'm Mohamed Bondok
 
-### 🚀 Aspiring Web3 & Blockchain Developer
+### Blockchain Engineer | Smart Contract & Solana Developer
 
 ## 👨‍💻 About Me
 
-I'm a **Computer Science student at Tanta University** and an **Aspiring Web3 and Blockchain Developer** passionate about building decentralized applications and smart contracts.
+I'm a **Computer Science student at Tanta University** focused on building secure and reliable blockchain applications.
 
-I'm currently focused on learning and developing my skills in **Blockchain Development, Ethereum, Solidity, Smart Contracts, and DeFi**.
+I work with **Solidity, Ethereum, and EVM-based development**, and I'm expanding my expertise in the **Solana ecosystem** using **Rust and Anchor**. I'm especially interested in **blockchain security, smart contract auditing, DeFi protocols, and smart contract testing**.
 
-## 🛠️ Skills & Tools
+## 🛠️ Skills & Technologies
 
-* 🌐 **Web3**
-* ⛓️ **Blockchain Development**
-* 🔷 **Ethereum**
-* 🟣 **Solidity**
-* 📜 **Smart Contracts**
-* 💰 **DeFi**
-* 🪙 **ERC-20**
-* 🎨 **ERC-721**
-* 🛠️ **Foundry**
-* ⚒️ **Hardhat**
-* 📝 **Remix**
-* ⚡ **Ethers.js**
-* 🔐 **OpenZeppelin**
+### Blockchain & Web3
+- ⛓️ Blockchain Development
+- 🌐 Web3 & dApp Development
+- 🔷 Ethereum & EVM
+- ☀️ Solana
 
-## 📚 Currently Learning
+### Smart Contracts & Security
+- 📜 Smart Contract Development
+- 🔐 Blockchain Security
+- 🛡️ Smart Contract Auditing & Security Review
+- 🧪 Smart Contract Testing
+- 💰 DeFi Protocols
+- 🪙 ERC-20 & ERC-721
+- 🧰 OpenZeppelin
 
-* 🔗 Advanced **Blockchain Development**
-* 🟣 **Solidity** & Smart Contract Development
-* 🧪 **Foundry** & Smart Contract Testing
-* 💎 **Ethereum** & EVM
-* 💰 **DeFi Protocols**
-* 🌐 **Web3 dApp Development**
-* 🔐 Smart Contract Security
+### Languages & Frameworks
+- 🟣 Solidity
+- 🦀 Rust
+- ⚓ Anchor
+- 🛠️ Foundry
+- ⚒️ Hardhat
+- ⚡ Ethers.js
+- 📝 Remix
+
+## 📚 Current Focus
+- Solana program development with **Rust and Anchor**
+- Smart contract security and auditing practices
+- Secure Solidity development and Foundry testing
+- DeFi protocol design and blockchain architecture
 
 ## 🔗 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/mohamed-bondok-7226793b5)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-bondok-7226793b5)
 
 ## 📊 GitHub Stats
 
-![Mohamed Bondok's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mohamed-Bondok\&show_icons=true\&theme=tokyonight\&hide_border=true)
+![Mohamed Bondok's GitHub Stats](https://github-readme-stats.vercel.app/api?username=MohamedBondok-real&show_icons=true&theme=tokyonight&hide_border=true)
 
 ---
 
-⭐ **Always learning. Always building. Building the future with Web3.**
-
-
-<!--
-**MohamedBondok-real/MohamedBondok-real** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⭐ **Always learning. Always building. Focused on secure Web3 infrastructure.**
