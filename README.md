@@ -7,6 +7,8 @@
 
 Building decentralized applications and exploring the engineering practices behind secure, reliable on-chain systems.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-6C63FF?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-coral-eight-ak0daqk9ov.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:44m4md@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-MohamedBondok--real-181717?style=for-the-badge&logo=github)](https://github.com/MohamedBondok-real)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mohamed-bondok-7226793b5/)
 
@@ -103,6 +105,8 @@ A selection of repositories covering smart contracts, token standards, DeFi buil
 
 I'm interested in connecting with developers, blockchain engineers, and security researchers to learn, collaborate, and build meaningful Web3 projects.
 
+- **Portfolio:** [Visit my portfolio](https://portfolio-coral-eight-ak0daqk9ov.vercel.app/)
+- **Email:** [44m4md@gmail.com](mailto:44m4md@gmail.com)
 - **GitHub:** [@MohamedBondok-real](https://github.com/MohamedBondok-real)
 - **LinkedIn:** [Mohamed Bondok](https://www.linkedin.com/in/mohamed-bondok-7226793b5/)
 
